@@ -34,7 +34,7 @@ const Footer = () => {
             <h4 className="text-[12px] font-black uppercase tracking-[0.5em] text-secondary mb-8 md:mb-12 border-b border-slate-50 pb-4 italic">Region</h4>
             <div className="text-slate-600 uppercase font-black text-[12px] tracking-[0.4em] leading-loose italic text-left">
               <span className="text-primary font-black italic block mb-2 underline decoration-accent/20 decoration-2 underline-offset-4 pointer-events-none">PUDUCHERRY HEADQUARTER</span>
-              #1, 4th Cross, Anna Nagar East<br />
+              No 14 , Anna Nagar Main Road<br />
               PUDUCHERRY,605005<br />
               INDIA
             </div>
