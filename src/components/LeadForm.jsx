@@ -125,27 +125,21 @@ const LeadForm = ({ isHero = false }) => {
     setIsLoading(true);
     setStatus({ type: "", message: "" });
 
-    const serviceId = "service_77ra33m";
-    const templateId = "template_zb3pnsc";
-    const publicKey = "uwdLn2z7Y54zXoSg9";
+    const serviceId = "service_ml5u9jv";
+    const templateId = "template_crg08kn";
+    const publicKey = "d8n3EEx2uQUaQ_SZ0";
+
+    const submittedAt = new Date().toLocaleString();
 
     const emailParams = {
-      message: `
-🚀 NEW LEAD CAPTURE: Education Loan Portal
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-👤 STUDENT DETAILS:
-• Name: ${formData.name}
-• Email: ${formData.email}
-• Phone: ${formData.phone}
-
-💰 LOAN PREFERENCES:
-• Service Type: ${formData.service}
-• Study Destination: ${formData.country}
-• Looking For: ${formData.intent}
-
-📅 SUBMISSION TIME: ${new Date().toLocaleString()}
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-      `,
+      name: formData.name,
+      email: formData.email,
+      phone: formData.phone,
+      service: formData.service,
+      country: formData.country,
+      intent: formData.intent,
+      time: submittedAt,
+      message: `Name: ${formData.name} | Email: ${formData.email} | Phone: ${formData.phone} | Service: ${formData.service} | Destination: ${formData.country} | Looking For: ${formData.intent} | Time: ${submittedAt}`,
     };
 
     emailjs
